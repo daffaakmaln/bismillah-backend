@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+Pillow
+google-genai
+mangum
+requests
+python-multipart
